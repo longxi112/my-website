@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "欢迎来到我的个人网站",
+    "section": "",
+    "text": "欢迎访问我的个人网站！这里是我分享知识、记录成长的地方。\n\n\n本网站使用 Quarto 构建，托管于 GitHub Pages。\n\n\n\n\n🚀 2026-03 — 网站正式上线！\n📚 持续更新中 — 技术文章、学习笔记\n\n\n\n\n\nGitHub：@longxi112\n\n\n\n“持续学习，持续成长。”"
+  },
+  {
+    "objectID": "index.html#关于本站",
+    "href": "index.html#关于本站",
+    "title": "欢迎来到我的个人网站",
+    "section": "",
+    "text": "本网站使用 Quarto 构建，托管于 GitHub Pages。"
+  },
+  {
+    "objectID": "index.html#近期动态",
+    "href": "index.html#近期动态",
+    "title": "欢迎来到我的个人网站",
+    "section": "",
+    "text": "🚀 2026-03 — 网站正式上线！\n📚 持续更新中 — 技术文章、学习笔记"
+  },
+  {
+    "objectID": "index.html#联系我",
+    "href": "index.html#联系我",
+    "title": "欢迎来到我的个人网站",
+    "section": "",
+    "text": "GitHub：@longxi112\n\n\n\n“持续学习，持续成长。”"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "关于我",
+    "section": "",
+    "text": "你好！我是李龙溪，热爱技术与学习的探索者。"
+  },
+  {
+    "objectID": "about.html#个人简介",
+    "href": "about.html#个人简介",
+    "title": "关于我",
+    "section": "",
+    "text": "你好！我是李龙溪，热爱技术与学习的探索者。"
+  },
+  {
+    "objectID": "about.html#技能",
+    "href": "about.html#技能",
+    "title": "关于我",
+    "section": "技能",
+    "text": "技能\n\n📊 数据分析与可视化\n💻 编程开发（Python、R）\n🌐 Web 开发"
+  },
+  {
+    "objectID": "about.html#教育背景",
+    "href": "about.html#教育背景",
+    "title": "关于我",
+    "section": "教育背景",
+    "text": "教育背景\n\n\n\n时间\n学校\n专业\n\n\n\n\n2025-09 至今\n华中农业大学\n植物营养学"
+  },
+  {
+    "objectID": "about.html#兴趣爱好",
+    "href": "about.html#兴趣爱好",
+    "title": "关于我",
+    "section": "兴趣爱好",
+    "text": "兴趣爱好\n\n阅读技术博客\n开源项目贡献\n数据科学研究"
+  },
+  {
+    "objectID": "about.html#联系方式",
+    "href": "about.html#联系方式",
+    "title": "关于我",
+    "section": "联系方式",
+    "text": "联系方式\n如果你有任何问题或合作意向，欢迎通过以下方式联系我：\n\n📧 GitHub Issues：github.com/longxi112"
+  }
+]
