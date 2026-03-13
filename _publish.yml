@@ -1,0 +1,4 @@
+- source: project
+  gh-pages:
+    - id: my-website
+      url: 'https://longxi112.github.io/my-website'
